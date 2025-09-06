@@ -1,0 +1,6 @@
+subcontractor_id,name,cost_per_unit,distance_km,machine_types
+SC001,Global Apparel Ltd,1.2,12,"Sewing,Cutting"
+SC002,QuickStitch Pvt,1.5,8,"Embroidery,Sewing"
+SC003,Metro Textiles,1.1,20,"Knitting,Sewing"
+SC004,CityLine Fashions,1.3,5,"Cutting,Embroidery"
+SC005,Ocean Garments,1.4,18,"Knitting,Embroidery,Sewing"
